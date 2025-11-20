@@ -1,0 +1,33 @@
+# --- GÜVENLİK (Çok Önemli) ---
+secrets/
+*.key
+*.pem
+*.p12
+*.jks
+
+# --- UYGULAMA ÇIKTILARI ---
+**/faturalar/
+*.pdf
+*.log
+logs/
+
+# --- IDE & SİSTEM ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# --- JAVA & MAVEN ---
+target/
+mvnw
+mvnw.cmd
+.mvn/
+*.class
+*.jar
+*.war
+
+# --- YEDEKLER ---
+*.bak
+*.old
+*.swp
